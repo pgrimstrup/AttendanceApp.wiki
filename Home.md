@@ -22,7 +22,7 @@ This data should be editable by club administrators. Club members should be able
 
 1. Download the code and open in Visual Studio. 
 2. Ensure that `AttendanceBlazor` is set as your startup project.
-3. Check `appsettings.Development.json` in that project and change the connection `DefaultConnection` connection string to your desired target database. This will be created if does not yet exist.
+3. Check `appsettings.Development.json` in that project and change the connection `DefaultConnection` connection string to your desired target database. This will be created if it does not yet exist.
 4. Run the App. The database will be created if needed, and the schema created.
 5. The App will download the iCalendar for Rifle Rod and Gun Club (https://rrgc.nz) which is hosted on TeamUp. This is a publicly available calendar.
 
@@ -44,6 +44,8 @@ From the Match Calendar, you can also untick the checkbox associated with any gr
 
 Every green day is a qualifying day. Returning to the home page, you should now see the sample user has a number of matches linked to him. Clicking the link to go through to the Attendance Details page, will show which match days were actually counted as a qualifying day. 
 
+# Attendance Details
+
 In the Attendance Details page, you have the option to do the following:
 * Exclude an attendance from counting as qualifying - this allows an Admin to exclude an attendance when the club member arrives and quickly exits (did not participate in the match). 
 * Include an attendance as counting as qualifying - this allows an Admin to include an attendance for a club member if they arrived on a day when a match was taking place but did not swipe their access card on the range (they forgot). It can also be used if a club member entered and exited the range as a passenger in a car and did not swipe their card (this is against the club rules as we need to know who is on the range at all times).
@@ -59,6 +61,6 @@ So that's about it. A basic Attendance tracking app for RRGC, which uses Sporty 
 # To Do List
 
 1. Security - add Admin, Member and Public security levels. Admin and Member login using 2FA (confirm by code sent to email or SMS).
-2. Home Page - this will Public as there is no identifying information on there, and it shows an aggregate of attendance counts.
+2. Home Page - this will be Public as there is no identifying information on there, and it shows an aggregate of attendance counts.
 3. Match Calendar - lock down the editing to Admin only. Otherwise the Match Calendar page can be public.
 4. Attendance Details - lock down to Member or Admin. Admin has full access. Member can see only their own details, no editing.
