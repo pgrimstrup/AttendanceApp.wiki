@@ -64,3 +64,5 @@ So that's about it. A basic Attendance tracking app for RRGC, which uses Sporty 
 2. Home Page - this will be Public as there is no identifying information on there, and it shows an aggregate of attendance counts.
 3. Match Calendar - lock down the editing to Admin only. Otherwise the Match Calendar page can be public.
 4. Attendance Details - lock down to Member or Admin. Admin has full access. Member can see only their own details, no editing.
+5. Club Member Search - search screen to allow club administrator to quickly find the firearms licensing details for any user/card number/PNZ number/FAL number.
+6. Club Member Issues - page displaying any issues related to data consistency and cleanliness. This can be used to update the source systems and improve accuracy and correctness.
